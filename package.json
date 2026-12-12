@@ -2,21 +2,50 @@
   "name": "vitual-git",
   "displayName": "Vitual Git",
   "description": "登录 VTX 账户，在 VS Code 中创建和管理 Vitual Git 仓库。",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "xring",
   "license": "MIT",
   "icon": "icon.png",
-  "engines": { "vscode": "^1.85.0" },
-  "categories": ["Other"],
-  "activationEvents": ["onView:vitualGit.main"],
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
   "main": "./extension.js",
   "contributes": {
-    "viewsContainers": { "activitybar": [{ "id": "vitualGit", "title": "Vitual Git", "icon": "icon.svg" }] },
-    "views": { "vitualGit": [{ "id": "vitualGit.main", "name": "Vitual Git", "type": "webview" }] },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "vitualGit",
+          "title": "Vitual Git",
+          "icon": "icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "vitualGit": [
+        {
+          "id": "vitualGit.main",
+          "name": "Vitual Git",
+          "type": "webview",
+          "icon": "icon.svg"
+        }
+      ]
+    },
     "commands": [
-      { "command": "vitualGit.login", "title": "Vitual Git: 登录" },
-      { "command": "vitualGit.init", "title": "Vitual Git: 初始化仓库" },
-      { "command": "vitualGit.commit", "title": "Vitual Git: 提交" }
+      {
+        "command": "vitualGit.login",
+        "title": "Vitual Git: 登录"
+      },
+      {
+        "command": "vitualGit.init",
+        "title": "Vitual Git: 初始化仓库"
+      },
+      {
+        "command": "vitualGit.commit",
+        "title": "Vitual Git: 提交"
+      }
     ]
   }
 }
